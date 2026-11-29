@@ -21,7 +21,13 @@ const artigo: ArtigoMontessori = {
   "A parte mais difícil fica para o fim, e é dirigida ao adulto: a convicção de nada poder diretamente, nem sobre o que a criança aprende, nem sobre a sua disciplina. Não é uma retirada, porque a professora prepara o ambiente, inicia a criança nos exercícios com exatidão e está sempre pronta a acudir quando chamada. É uma mudança de onde se põe a força. A pergunta que o texto deixa é concreta: diante de uma criança que repete pela vigésima vez uma coisa sem utilidade aparente, o que fazemos?"
  ],
  "tituloSecao": "O texto de Maria Montessori, na íntegra",
- "relacionados": [],
+ "relacionados": [
+  {
+   "slug": "montessori-o-ambiente-da-crianca",
+   "titulo": "O ambiente da criança",
+   "ano": "1927"
+  }
+ ],
  "ponte": [
   {
    "to": "/montessori-x-tradicional",

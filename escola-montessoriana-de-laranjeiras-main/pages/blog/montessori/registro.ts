@@ -4,6 +4,17 @@ import type { BlogPostMeta } from '../posts';
 /** Textos de Maria Montessori com apresentação da escola: posts comuns do blog, publicados pela data. */
 export const montessoriPosts: BlogPostMeta[] = [
  {
+  "slug": "montessori-o-ambiente-da-crianca",
+  "date": "2026-11-29",
+  "seoTitle": "O ambiente da criança, por Maria Montessori (1927)",
+  "title": "O ambiente da criança: copos que quebram e móveis que fazem barulho",
+  "excerpt": "Móveis leves, panos de pó bonitos, copos de vidro: Montessori explica por que o ambiente deve mostrar o erro à criança em vez de escondê-lo.",
+  "image": "/images/montessori/concentracao.jpg",
+  "imageAlt": "Criança pequena profundamente concentrada em um trabalho manual com material concreto",
+  "dateDisplay": "29 de novembro de 2026",
+  "readingTime": "12 min"
+ },
+ {
   "slug": "montessori-generalidades-sobre-o-meu-metodo",
   "date": "2026-11-24",
   "seoTitle": "O método Montessori resumido por ela mesma (1927)",
