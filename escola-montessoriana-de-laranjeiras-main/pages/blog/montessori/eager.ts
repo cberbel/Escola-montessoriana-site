@@ -1,5 +1,6 @@
 // GERADO por gera.py (Documents/Montessori - Obras gratuitas/07 - Artigos comentados (blog)). Não editar à mão.
 import type React from 'react';
+import A09 from './artigos/montessori-a-nova-professora';
 import A19 from './artigos/montessori-o-ambiente-da-crianca';
 import A21 from './artigos/montessori-generalidades-sobre-o-meu-metodo';
 import A16 from './artigos/montessori-periodos-sensiveis';
@@ -17,6 +18,7 @@ import A59 from './artigos/montessori-encontrei-ouro-em-vez-de-trigo';
 
 /** slug -> artigo (imports estáticos; só o prerender usa). */
 export const montessoriComponents: Record<string, React.ComponentType> = {
+  'montessori-a-nova-professora': A09,
   'montessori-o-ambiente-da-crianca': A19,
   'montessori-generalidades-sobre-o-meu-metodo': A21,
   'montessori-periodos-sensiveis': A16,

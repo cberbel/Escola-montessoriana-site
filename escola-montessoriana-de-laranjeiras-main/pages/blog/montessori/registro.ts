@@ -4,6 +4,17 @@ import type { BlogPostMeta } from '../posts';
 /** Textos de Maria Montessori com apresentação da escola: posts comuns do blog, publicados pela data. */
 export const montessoriPosts: BlogPostMeta[] = [
  {
+  "slug": "montessori-a-nova-professora",
+  "date": "2026-12-04",
+  "seoTitle": "A nova professora, por Maria Montessori (1925)",
+  "title": "A nova professora: mostrar em vez de mandar, e saber quando não intervir",
+  "excerpt": "Antes de dar uma ordem, mostrar como se faz. E respeitar a criança não é respeitar a desordem: o papel do adulto num artigo de Montessori de 1925.",
+  "image": "/images/montessori/vida-pratica-estante.jpg",
+  "imageAlt": "Criança pega seu trabalho sozinha na estante baixa de uma sala Montessori preparada",
+  "dateDisplay": "4 de dezembro de 2026",
+  "readingTime": "12 min"
+ },
+ {
   "slug": "montessori-o-ambiente-da-crianca",
   "date": "2026-11-29",
   "seoTitle": "O ambiente da criança, por Maria Montessori (1927)",

@@ -25,6 +25,11 @@ const artigo: ArtigoMontessori = {
    "slug": "montessori-o-carater-da-crianca",
    "titulo": "O caráter da criança",
    "ano": "1924"
+  },
+  {
+   "slug": "montessori-a-nova-professora",
+   "titulo": "A nova professora",
+   "ano": "1925"
   }
  ],
  "ponte": [
