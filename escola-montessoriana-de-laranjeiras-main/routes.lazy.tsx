@@ -27,6 +27,7 @@ export const pages: Pages = {
   CrecheCatete: lazy(() => import('./pages/landing/CrecheCatete').then((m) => ({ default: m.CrecheCatete }))),
   CrecheCosmeVelho: lazy(() => import('./pages/landing/CrecheCosmeVelho').then((m) => ({ default: m.CrecheCosmeVelho }))),
   EscolaCosmeVelho: lazy(() => import('./pages/landing/EscolaCosmeVelho').then((m) => ({ default: m.EscolaCosmeVelho }))),
+  EscolaMontessoriCopacabana: lazy(() => import('./pages/landing/EscolaMontessoriCopacabana').then((m) => ({ default: m.EscolaMontessoriCopacabana }))),
   MainEn: lazy(() => import('./components/en/MainEn').then((m) => ({ default: m.MainEn }))),
   MainFr: lazy(() => import('./components/fr/MainFr').then((m) => ({ default: m.MainFr }))),
   HomeFr: lazy(() => import('./pages/fr/HomeFr').then((m) => ({ default: m.HomeFr }))),

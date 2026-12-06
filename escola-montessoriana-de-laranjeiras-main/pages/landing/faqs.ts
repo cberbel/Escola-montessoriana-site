@@ -60,11 +60,11 @@ export const faqCrecheLaranjeiras: ItemFAQ[] = [
 export const faqCrecheFlamengo: ItemFAQ[] = [
   {
     p: 'A Escola Montessoriana fica no Flamengo?',
-    r: 'Não. A escola fica em Laranjeiras, na Rua das Laranjeiras, 540 — cerca de 5 minutos de carro da Rua Conde de Baependi e do Largo do Machado.',
+    r: 'Não. A escola fica no fim da Rua das Laranjeiras, no número 540, onde Laranjeiras encontra o Cosme Velho: 2 km do Largo do Machado e 2,5 km da Rua Conde de Baependi.',
   },
   {
     p: 'Quanto tempo leva do Flamengo até a escola?',
-    r: 'Da Conde de Baependi ou da Praça São Salvador, cerca de 5 minutos de carro. Do Largo do Machado e do Catete o trajeto é igualmente curto: é subir a Rua das Laranjeiras.',
+    r: 'Saindo às 7h45 de uma segunda-feira, o Google Maps dá de 6 a 16 minutos de carro a partir do Largo do Machado e de 7 a 18 minutos da Praça São Salvador ou da Conde de Baependi, conforme o trânsito. Sem carro, a linha de ônibus 422 sobe a Rua das Laranjeiras a partir do Largo do Machado.',
   },
   {
     p: 'Vale a pena sair do bairro por causa de uma escola?',
@@ -81,6 +81,29 @@ export const faqCrecheFlamengo: ItemFAQ[] = [
   {
     p: 'Como agendar uma visita vindo do Flamengo?',
     r: 'Pelo WhatsApp da escola ou pela página de agendamento do site. Vale marcar no mesmo horário em que você faria o trajeto no dia a dia, para medir o tempo real de casa até a porta.',
+  },
+];
+
+export const faqEscolaMontessoriCopacabana: ItemFAQ[] = [
+  {
+    p: 'A Escola Montessoriana fica em Copacabana?',
+    r: 'Não. A escola fica no início do Cosme Velho, na Rua das Laranjeiras, 540 (fundos), a cerca de 6 a 8 km de Copacabana, conforme o ponto do bairro.',
+  },
+  {
+    p: 'Quanto tempo leva de Copacabana até a escola?',
+    r: 'Saindo às 7h45 de uma segunda-feira, o Google Maps dá de 12 a 28 minutos de carro da Rua Belfort Roxo ou da Rua Siqueira Campos, e de 14 a 35 minutos da Rua Francisco Sá, no Posto 6. Do meio e do fim do bairro, o caminho costuma ser o Túnel Rebouças, com saída no Cosme Velho.',
+  },
+  {
+    p: 'Dá para ir de transporte público?',
+    r: 'Sim: metrô da estação Siqueira Campos até o Largo do Machado e, de lá, a linha de ônibus 422 pela Rua das Laranjeiras. São cerca de 23 minutos no horário de entrada, conforme a espera do ônibus.',
+  },
+  {
+    p: 'De que idade a que idade a escola atende?',
+    r: 'Do berçário, a partir de 9 meses, ao Ensino Fundamental, até 12 anos, em turmas de idades misturadas: 9 meses a 3 anos, 2 anos e meio a 6 anos, e 7 a 12 anos.',
+  },
+  {
+    p: 'Quais são os horários?',
+    r: 'Das 7h30 às 19h, com meio período (8h às 12h ou 13h às 17h), integral (8h às 17h), estendido (7h30 às 19h) e frequência reduzida em dias alternados.',
   },
 ];
 

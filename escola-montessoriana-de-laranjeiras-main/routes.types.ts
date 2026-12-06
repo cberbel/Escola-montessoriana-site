@@ -18,6 +18,7 @@ export interface Pages {
   CrecheCatete: React.ComponentType;
   CrecheCosmeVelho: React.ComponentType;
   EscolaCosmeVelho: React.ComponentType;
+  EscolaMontessoriCopacabana: React.ComponentType;
   MainEn: React.ComponentType;
   MainFr: React.ComponentType;
   HomeFr: React.ComponentType;

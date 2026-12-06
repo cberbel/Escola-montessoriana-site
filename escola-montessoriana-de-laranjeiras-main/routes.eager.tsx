@@ -24,6 +24,7 @@ import { CrecheBotafogo } from './pages/landing/CrecheBotafogo';
 import { CrecheCatete } from './pages/landing/CrecheCatete';
 import { CrecheCosmeVelho } from './pages/landing/CrecheCosmeVelho';
 import { EscolaCosmeVelho } from './pages/landing/EscolaCosmeVelho';
+import { EscolaMontessoriCopacabana } from './pages/landing/EscolaMontessoriCopacabana';
 import { MainEn } from './components/en/MainEn';
 import { MainFr } from './components/fr/MainFr';
 import { HomeFr } from './pages/fr/HomeFr';
@@ -69,6 +70,7 @@ export const pages: Pages = {
   CrecheCatete,
   CrecheCosmeVelho,
   EscolaCosmeVelho,
+  EscolaMontessoriCopacabana,
   MainEn,
   MainFr,
   HomeFr,

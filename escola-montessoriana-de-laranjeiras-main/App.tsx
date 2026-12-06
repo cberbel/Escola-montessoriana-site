@@ -107,6 +107,7 @@ export const AppShell: React.FC<{ pages?: Pages }> = ({ pages: P = lazyPages }) 
             <Route path="creche-catete" element={<P.CrecheCatete />} />
             <Route path="creche-cosme-velho" element={<P.CrecheCosmeVelho />} />
             <Route path="escola-cosme-velho" element={<P.EscolaCosmeVelho />} />
+            <Route path="escola-montessori-copacabana" element={<P.EscolaMontessoriCopacabana />} />
             {/* 404 de verdade: o prerender grava esta tela em dist/404.html e a Vercel a
                 serve com status 404 para qualquer caminho que não exista (antes, a home
                 voltava com 200 — "soft 404" para o Google). */}

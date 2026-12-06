@@ -17,7 +17,7 @@ import {
   MONTESSORI_TRADICIONAL_TITLE,
   MONTESSORI_TRADICIONAL_DESCRIPTION,
 } from './pages/landing/MontessoriETradicional';
-import { faqCrecheLaranjeiras, faqCrecheFlamengo, faqCrecheBotafogo, faqCrecheCatete, faqCrecheCosmeVelho, faqEscolaCosmeVelho, faqMensalidade, type ItemFAQ } from './pages/landing/faqs';
+import { faqCrecheLaranjeiras, faqCrecheFlamengo, faqCrecheBotafogo, faqCrecheCatete, faqCrecheCosmeVelho, faqEscolaCosmeVelho, faqEscolaMontessoriCopacabana, faqMensalidade, type ItemFAQ } from './pages/landing/faqs';
 
 export function render(url: string): string {
   return renderToString(
@@ -198,10 +198,11 @@ const rotasBase: RotaPrerender[] = [
   },
   {
     url: '/creche-flamengo',
-    title: 'Creche perto do Flamengo, a 5 minutos | Escola Montessoriana',
+    title: 'Creche perto do Flamengo e do Largo do Machado | Escola Montessoriana',
     description:
-      'Creche e berçário Montessori a 5 minutos do Flamengo, na Rua das Laranjeiras. A partir de 9 meses, 1 professora para cada 3 bebês e horários das 7h30 às 19h.',
+      'Creche e berçário Montessori a 2 km do Largo do Machado, subindo a Rua das Laranjeiras: 6 a 18 min de carro às 7h45. A partir de 9 meses, das 7h30 às 19h.',
     faq: faqCrecheFlamengo,
+    lastmod: '2026-12-06',
   },
   {
     url: '/creche-botafogo',
@@ -234,6 +235,14 @@ const rotasBase: RotaPrerender[] = [
       'Escola infantil Montessori no início do Cosme Velho, de 9 meses ao Ensino Fundamental. Rua das Laranjeiras, 540, trecho que já é Cosme Velho.',
     faq: faqEscolaCosmeVelho,
     lastmod: '2026-11-23',
+  },
+  {
+    url: '/escola-montessori-copacabana',
+    title: 'Escola Montessori perto de Copacabana | Escola Montessoriana',
+    description:
+      'Escola Montessori do berçário ao Fundamental no início do Cosme Velho: de Copacabana, 12 a 28 minutos de carro às 7h45 ou 23 minutos de metrô e ônibus 422.',
+    faq: faqEscolaMontessoriCopacabana,
+    lastmod: '2026-12-06',
   },
   {
     url: '/agrupada-3',

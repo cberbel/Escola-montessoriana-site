@@ -123,7 +123,8 @@ export const EscolaPertoDeCasa: React.FC = () => (
         Estimativas em horário fora de pico, a partir da Rua das Laranjeiras, 540 (fundos) — o trajeto da Praia do
         Flamengo foi cronometrado de verdade, de carro, no meio da manhã. Vale conferir no seu aplicativo de mapas
         no seu horário real. Os caminhos em detalhe:{' '}
-        <L to="/creche-flamengo">do Flamengo e do Catete</L> e <L to="/creche-botafogo">de Botafogo</L>.
+        <L to="/creche-flamengo">do Flamengo e do Catete</L>, <L to="/creche-botafogo">de Botafogo</L> e{' '}
+        <L to="/escola-montessori-copacabana">de Copacabana</L>.
       </p>
     </div>
     <P>
