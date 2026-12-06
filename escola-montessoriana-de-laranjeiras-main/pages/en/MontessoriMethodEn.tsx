@@ -292,7 +292,7 @@ export const MontessoriMethodEn: React.FC = () => {
           { titulo: "Observe before stepping in.", texto: "Not every struggle needs an adult's help right away." },
           { titulo: "Give them time to try, make mistakes and fix them.", texto: "Don't show the solution too soon." },
           { titulo: "Talk less.", texto: "Give clear, short instructions. Then let the child work." },
-          { titulo: "Avoid constant praise and correction.", texto: "Don't make the adult the permanent source of approval." },
+          { titulo: "Avoid constant praise and correction.", texto: "Don't interrupt a child at work to praise or correct. When a child comes to show you what they did, look and acknowledge it with a word and a smile, without comparing or labeling." },
           { titulo: "Respect the work cycle.", texto: "Whenever possible, let the child choose, do, finish and put away." },
           { titulo: "Foster independence.", texto: <>{"Before you act, ask yourself:"}<PerguntaOuro>{"“Does my help make this child need me more, or need me less?”"}</PerguntaOuro></> },
         ]}

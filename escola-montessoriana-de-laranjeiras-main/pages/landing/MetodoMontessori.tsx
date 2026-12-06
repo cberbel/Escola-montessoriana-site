@@ -288,7 +288,7 @@ export const MetodoMontessori: React.FC = () => {
           { titulo: "Observe antes de intervir.", texto: "Nem toda dificuldade precisa da ajuda imediata do adulto." },
           { titulo: "Dê tempo para tentar, errar e corrigir.", texto: "Não mostre a solução cedo demais." },
           { titulo: "Fale menos.", texto: "Dê instruções claras e breves. Depois, permita que a criança trabalhe." },
-          { titulo: "Evite elogios e correções constantes.", texto: "Não transforme o adulto na fonte permanente de aprovação." },
+          { titulo: "Evite elogios e correções constantes.", texto: "Não interrompa quem trabalha para elogiar ou corrigir. Quando a criança vier mostrar o que fez, olhe e confirme com uma palavra e um sorriso, sem comparar nem rotular." },
           { titulo: "Respeite o ciclo de trabalho.", texto: "Sempre que possível, deixe a criança escolher, realizar, concluir e guardar." },
           { titulo: "Promova autonomia.", texto: <>{"Antes de agir, pergunte-se:"}<PerguntaOuro>{"“Minha intervenção ajuda esta criança a precisar mais de mim ou menos de mim?”"}</PerguntaOuro></> },
         ]}

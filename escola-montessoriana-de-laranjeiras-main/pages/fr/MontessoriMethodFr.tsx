@@ -295,7 +295,7 @@ export const MontessoriMethodFr: React.FC = () => {
           { titulo: "Observez avant d'intervenir.", texto: "Toute difficulté ne demande pas l'aide immédiate de l'adulte." },
           { titulo: "Laissez-lui le temps d'essayer, de se tromper et de se corriger.", texto: "Ne montrez pas la solution trop tôt." },
           { titulo: "Parlez moins.", texto: "Donnez des consignes claires et brèves. Puis laissez l'enfant travailler." },
-          { titulo: "Évitez les compliments et les corrections permanents.", texto: "Ne faites pas de l'adulte la source constante d'approbation." },
+          { titulo: "Évitez les compliments et les corrections permanents.", texto: "N'interrompez pas un enfant qui travaille pour le complimenter ou le corriger. Quand l'enfant vient vous montrer ce qu'il a fait, regardez, et répondez d'un mot et d'un sourire, sans comparer ni étiqueter." },
           { titulo: "Respectez le cycle de travail.", texto: "Autant que possible, laissez l'enfant choisir, réaliser, terminer et ranger." },
           { titulo: "Favorisez l'autonomie.", texto: <>{"Avant d'agir, demandez-vous :"}<PerguntaOuro>{"« Mon intervention aide-t-elle cet enfant à avoir plus besoin de moi, ou moins besoin de moi ? »"}</PerguntaOuro></> },
         ]}
