@@ -4,6 +4,17 @@ import type { BlogPostMeta } from '../posts';
 /** Textos de Maria Montessori com apresentação da escola: posts comuns do blog, publicados pela data. */
 export const montessoriPosts: BlogPostMeta[] = [
  {
+  "slug": "montessori-perguntas-e-respostas",
+  "date": "2026-12-09",
+  "seoTitle": "Montessori: trabalho individual e vida social na escola",
+  "title": "Perguntas e respostas: a criança que trabalha sozinha aprende a conviver?",
+  "excerpt": "Trabalhar sozinha, e só no que escolheu, prepara para a vida em sociedade? Em 1924, Montessori responde com a orquestra, o leite do bebê e os heróis.",
+  "image": "/images/montessori/concentracao.jpg",
+  "imageAlt": "Criança pequena profundamente concentrada em um trabalho manual com material concreto",
+  "dateDisplay": "9 de dezembro de 2026",
+  "readingTime": "6 min"
+ },
+ {
   "slug": "montessori-a-nova-professora",
   "date": "2026-12-04",
   "seoTitle": "A nova professora, por Maria Montessori (1925)",
