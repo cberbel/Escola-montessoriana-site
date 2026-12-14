@@ -4,6 +4,17 @@ import type { BlogPostMeta } from '../posts';
 /** Textos de Maria Montessori com apresentação da escola: posts comuns do blog, publicados pela data. */
 export const montessoriPosts: BlogPostMeta[] = [
  {
+  "slug": "montessori-o-trabalho-da-crianca",
+  "date": "2026-12-14",
+  "seoTitle": "O trabalho da criança, por Montessori: mão e independência",
+  "title": "O trabalho da criança: Montessori sobre a mão, os brinquedos e a independência",
+  "excerpt": "Por que a criança troca o brinquedo pela vassoura? Três trechos de Montessori sobre a mão, as coisas reais e o trabalho que constrói a personalidade.",
+  "image": "/images/acolhimento/colo-patio.jpg",
+  "imageAlt": "Professora com bebê no colo no pátio arborizado da escola",
+  "dateDisplay": "14 de dezembro de 2026",
+  "readingTime": "14 min"
+ },
+ {
   "slug": "montessori-perguntas-e-respostas",
   "date": "2026-12-09",
   "seoTitle": "Montessori: trabalho individual e vida social na escola",
