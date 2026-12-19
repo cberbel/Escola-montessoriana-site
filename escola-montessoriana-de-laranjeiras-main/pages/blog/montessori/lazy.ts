@@ -4,6 +4,7 @@ import type React from 'react';
 
 /** slug -> artigo carregado sob demanda (um chunk por artigo). */
 export const montessoriComponents: Record<string, React.ComponentType> = {
+  'montessori-o-instinto-de-posse': lazy(() => import('./artigos/montessori-o-instinto-de-posse')),
   'montessori-o-trabalho-da-crianca': lazy(() => import('./artigos/montessori-o-trabalho-da-crianca')),
   'montessori-perguntas-e-respostas': lazy(() => import('./artigos/montessori-perguntas-e-respostas')),
   'montessori-a-nova-professora': lazy(() => import('./artigos/montessori-a-nova-professora')),

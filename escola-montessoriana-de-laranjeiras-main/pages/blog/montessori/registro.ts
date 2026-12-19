@@ -4,6 +4,17 @@ import type { BlogPostMeta } from '../posts';
 /** Textos de Maria Montessori com apresentação da escola: posts comuns do blog, publicados pela data. */
 export const montessoriPosts: BlogPostMeta[] = [
  {
+  "slug": "montessori-o-instinto-de-posse",
+  "date": "2026-12-19",
+  "seoTitle": "Montessori e o instinto de posse na criança",
+  "title": "O instinto de posse: por que a criança quebra o que tanto quis, segundo Montessori",
+  "excerpt": "A criança que arranca a flor e quebra o brinquedo não muda com sermão. Montessori mostra como o desejo de possuir vira vontade de conhecer e de cuidar.",
+  "image": "/images/montessori/vida-pratica-tapete.jpg",
+  "imageAlt": "Criança escolhe um trabalho e o leva para o tapete, na sala Montessori",
+  "dateDisplay": "19 de dezembro de 2026",
+  "readingTime": "6 min"
+ },
+ {
   "slug": "montessori-o-trabalho-da-crianca",
   "date": "2026-12-14",
   "seoTitle": "O trabalho da criança, por Montessori: mão e independência",
