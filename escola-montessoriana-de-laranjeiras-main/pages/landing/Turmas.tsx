@@ -82,6 +82,10 @@ export const Turmas: React.FC = () => {
           </Link>. Mora no Cosme Velho?{' '}
           <Link to="/creche-cosme-velho" className="text-montessori-green font-semibold underline hover:no-underline">
             Veja a caminhada até a escola
+          </Link>{' '}
+          e a página da{' '}
+          <Link to="/escola-cosme-velho" className="text-montessori-green font-semibold underline hover:no-underline">
+            escola infantil no Cosme Velho
           </Link>.
         </P>
       </LandingSection>

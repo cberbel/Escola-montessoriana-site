@@ -188,21 +188,23 @@ const rotasBase: RotaPrerender[] = [
     title: `Turmas: do berçário ao fundamental | ${MARCA_CURTA}`,
     description:
       'Turmas de idades misturadas: berçário e creche (9 meses a 3 anos), pré-escola (2,5 a 6) e Ensino Fundamental (7 a 12). Horários e frequência flexíveis.',
+    lastmod: '2026-12-19',
   },
   {
     url: '/creche-laranjeiras',
-    title: 'Creche em Laranjeiras a partir de 9 meses | Escola Montessoriana',
+    title: 'Creche Montessori em Laranjeiras, a partir de 9 meses',
     description:
       'Creche e berçário Montessori na Rua das Laranjeiras, 540, a partir de 9 meses: 1 professora para cada 3 bebês, adaptação respeitosa e horários das 7h30 às 19h.',
     faq: faqCrecheLaranjeiras,
+    lastmod: '2026-12-19',
   },
   {
     url: '/creche-flamengo',
-    title: 'Creche perto do Flamengo e do Largo do Machado | Escola Montessoriana',
+    title: 'Creche perto do Flamengo e do Largo do Machado | Montessori',
     description:
       'Creche e berçário Montessori a 2 km do Largo do Machado, subindo a Rua das Laranjeiras: 6 a 18 min de carro às 7h45. A partir de 9 meses, das 7h30 às 19h.',
     faq: faqCrecheFlamengo,
-    lastmod: '2026-12-06',
+    lastmod: '2026-12-19',
   },
   {
     url: '/creche-botafogo',
@@ -222,11 +224,11 @@ const rotasBase: RotaPrerender[] = [
   },
   {
     url: '/creche-cosme-velho',
-    title: 'Creche no Cosme Velho, a partir de 9 meses | Escola Montessoriana',
+    title: 'Creche Montessori no Cosme Velho, a partir de 9 meses',
     description:
       'Creche e berçário Montessori no Cosme Velho, no trecho final da Rua das Laranjeiras: 7 minutos a pé da estação do Trem do Corcovado. A partir de 9 meses.',
     faq: faqCrecheCosmeVelho,
-    lastmod: '2026-11-21',
+    lastmod: '2026-12-19',
   },
   {
     url: '/escola-cosme-velho',
@@ -234,7 +236,7 @@ const rotasBase: RotaPrerender[] = [
     description:
       'Escola infantil Montessori no início do Cosme Velho, de 9 meses ao Ensino Fundamental. Rua das Laranjeiras, 540, trecho que já é Cosme Velho.',
     faq: faqEscolaCosmeVelho,
-    lastmod: '2026-11-23',
+    lastmod: '2026-12-19',
   },
   {
     url: '/escola-montessori-copacabana',
@@ -242,13 +244,14 @@ const rotasBase: RotaPrerender[] = [
     description:
       'Escola Montessori do berçário ao Fundamental no início do Cosme Velho: de Copacabana, 12 a 28 minutos de carro às 7h45 ou 23 minutos de metrô e ônibus 422.',
     faq: faqEscolaMontessoriCopacabana,
-    lastmod: '2026-12-06',
+    lastmod: '2026-12-19',
   },
   {
     url: '/agrupada-3',
     title: `Ensino Fundamental Montessori, 7 a 12 anos | ${MARCA_CURTA}`,
     description:
       'O segundo plano de desenvolvimento na prática: a mente que raciocina, autonomia, trabalho em grupo e educação cósmica no Ensino Fundamental Montessori.',
+    lastmod: '2026-12-19',
   },
   {
     url: '/en',
@@ -396,8 +399,11 @@ const rotasBase: RotaPrerender[] = [
   },
 ];
 
-const LANG_DE_PREFIXO = (url: string): RotaPrerender['lang'] =>
-  url.startsWith('/en') ? 'en' : url.startsWith('/es') ? 'es' : url.startsWith('/fr') ? 'fr' : 'pt-BR';
+// Só o segmento exato conta: '/es' e '/es/...' são espanhol; '/escola-cosme-velho' é português.
+const LANG_DE_PREFIXO = (url: string): RotaPrerender['lang'] => {
+  const m = url.match(/^\/(en|es|fr)(?:\/|$)/);
+  return m ? (m[1] as RotaPrerender['lang']) : 'pt-BR';
+};
 
 const tituloCurto = (title: string) => title.split(' | ')[0];
 

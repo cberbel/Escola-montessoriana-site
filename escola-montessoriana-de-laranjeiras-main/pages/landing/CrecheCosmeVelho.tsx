@@ -30,7 +30,7 @@ import { faqCrecheCosmeVelho } from './faqs';
  */
 export const CrecheCosmeVelho: React.FC = () => {
   usePageMeta(
-    'Creche no Cosme Velho, a partir de 9 meses | Escola Montessoriana',
+    'Creche Montessori no Cosme Velho, a partir de 9 meses',
     'Creche e berçário Montessori no Cosme Velho, no trecho final da Rua das Laranjeiras: 7 minutos a pé da estação do Trem do Corcovado. A partir de 9 meses.'
   );
 

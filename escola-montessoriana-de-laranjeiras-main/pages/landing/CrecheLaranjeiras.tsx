@@ -11,7 +11,7 @@ import { faqCrecheLaranjeiras } from './faqs';
  */
 export const CrecheLaranjeiras: React.FC = () => {
   usePageMeta(
-    'Creche em Laranjeiras a partir de 9 meses | Escola Montessoriana',
+    'Creche Montessori em Laranjeiras, a partir de 9 meses',
     'Creche e berçário Montessori na Rua das Laranjeiras, 540, a partir de 9 meses: 1 professora para cada 3 bebês, adaptação respeitosa e horários das 7h30 às 19h.'
   );
 
@@ -114,7 +114,7 @@ export const CrecheLaranjeiras: React.FC = () => {
         <P>
           Vem do Flamengo ou do Catete?{' '}
           <Link to="/creche-flamengo" className="text-montessori-green font-semibold underline hover:no-underline">
-            São cinco minutos — e explicamos por que valem a pena
+            Veja os tempos de carro e de ônibus, e por que valem a pena
           </Link>. Vem de Botafogo?{' '}
           <Link to="/creche-botafogo" className="text-montessori-green font-semibold underline hover:no-underline">
             Veja os dois caminhos até a escola
@@ -123,7 +123,11 @@ export const CrecheLaranjeiras: React.FC = () => {
             Veja os caminhos de carro, de ônibus e a pé
           </Link>. Mora no Cosme Velho?{' '}
           <Link to="/creche-cosme-velho" className="text-montessori-green font-semibold underline hover:no-underline">
-            Somos vizinhos: veja a caminhada até a escola
+            Somos vizinhos: veja a caminhada até a creche no Cosme Velho
+          </Link>{' '}
+          e, para os maiores, a{' '}
+          <Link to="/escola-cosme-velho" className="text-montessori-green font-semibold underline hover:no-underline">
+            escola infantil no Cosme Velho
           </Link>.
         </P>
         <P>

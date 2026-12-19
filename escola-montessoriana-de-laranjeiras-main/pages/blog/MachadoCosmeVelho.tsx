@@ -89,7 +89,8 @@ export const MachadoCosmeVelho: React.FC = () => (
     <P>
       A escola fica no início do bairro, na Rua das Laranjeiras, 540, e recebe crianças dos 9 meses ao Ensino
       Fundamental. Veja como chegar e o que oferecemos na página da{' '}
-      <L to="/escola-cosme-velho">escola no Cosme Velho</L>, ou siga para o{' '}
+      <L to="/escola-cosme-velho">escola no Cosme Velho</L> e, para os bebês, na da{' '}
+      <L to="/creche-cosme-velho">creche no Cosme Velho</L>. Ou siga para o{' '}
       <L to="/blog/passeios-com-criancas-cosme-velho">roteiro de passeios com crianças pelo bairro</L>.
     </P>
 

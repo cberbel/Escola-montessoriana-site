@@ -75,6 +75,13 @@ export const Agrupada3: React.FC = () => {
           um jovem que pensa por conta própria, coopera e se responsabiliza — as competências que o futuro mais vai
           exigir.
         </P>
+        <P>
+          A Agrupada 3 funciona na mesma casa da creche e da pré-escola, na Rua das Laranjeiras, 540. Veja onde
+          fica e como chegar na página da{' '}
+          <Link to="/escola-cosme-velho" className="text-montessori-green font-semibold underline hover:no-underline">
+            escola no início do Cosme Velho
+          </Link>.
+        </P>
       </LandingSection>
 
       <LandingCTA

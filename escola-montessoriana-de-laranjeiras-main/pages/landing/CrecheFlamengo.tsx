@@ -22,7 +22,7 @@ import { faqCrecheFlamengo } from './faqs';
  */
 export const CrecheFlamengo: React.FC = () => {
   usePageMeta(
-    'Creche perto do Flamengo e do Largo do Machado | Escola Montessoriana',
+    'Creche perto do Flamengo e do Largo do Machado | Montessori',
     'Creche e berçário Montessori a 2 km do Largo do Machado, subindo a Rua das Laranjeiras: 6 a 18 min de carro às 7h45. A partir de 9 meses, das 7h30 às 19h.'
   );
 
