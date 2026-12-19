@@ -232,9 +232,9 @@ const rotasBase: RotaPrerender[] = [
   },
   {
     url: '/escola-cosme-velho',
-    title: 'Escola infantil no Cosme Velho | Escola Montessoriana',
+    title: 'Escola no Cosme Velho: educação infantil Montessori',
     description:
-      'Escola infantil Montessori no início do Cosme Velho, de 9 meses ao Ensino Fundamental. Rua das Laranjeiras, 540, trecho que já é Cosme Velho.',
+      'Escola Montessori no início do Cosme Velho: educação infantil (creche e pré-escola) e Ensino Fundamental. A 500 metros da estação do Trem do Corcovado.',
     faq: faqEscolaCosmeVelho,
     lastmod: '2026-12-19',
   },

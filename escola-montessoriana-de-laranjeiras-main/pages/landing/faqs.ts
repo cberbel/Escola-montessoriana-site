@@ -193,6 +193,14 @@ export const faqEscolaCosmeVelho: ItemFAQ[] = [
     r: 'Sim. Pelo Google Maps, são 500 metros (7 minutos) da estação do Trem do Corcovado, 550 metros (7 minutos) da Praça São Judas Tadeu e 850 metros (10 minutos) do Largo do Boticário, em trajeto predominantemente plano.',
   },
   {
+    p: 'A escola tem educação infantil e berçário?',
+    r: 'Sim. A educação infantil começa no berçário, a partir de 9 meses, e vai até os 6 anos: creche na Agrupada 1 e pré-escola na Agrupada 2. Até os 18 meses, há 1 professora para cada 3 bebês.',
+  },
+  {
+    p: 'Como chegar de ônibus ou de metrô?',
+    r: 'A linha 422 liga o Largo do Machado ao Cosme Velho e para no ponto Pires de Almeida, a menos de um minuto a pé da escola. De metrô, desça na estação Largo do Machado e pegue o 422 ali ao lado.',
+  },
+  {
     p: 'Até que idade a escola atende?',
     r: 'Do berçário ao Ensino Fundamental, em três turmas de idades misturadas: Agrupada 1, de 9 meses a 3 anos; Agrupada 2, de 2 anos e meio a 6 anos; e Agrupada 3, de 7 a 12 anos.',
   },

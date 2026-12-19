@@ -56,7 +56,7 @@ export const Main: React.FC = () => {
               className="flex items-start space-x-3 text-gray-300 hover:text-yellow-400 transition-colors"
             >
               <MapPin size={20} className="mt-1 shrink-0 text-yellow-400" />
-              <span>Rua das Laranjeiras, 540, fundos, segundo andar<br />Laranjeiras, Rio de Janeiro - RJ, 22240-006</span>
+              <span>Rua das Laranjeiras, 540, fundos, segundo andar<br />Laranjeiras, Rio de Janeiro - RJ, 22240-006<br />Entre Laranjeiras e o Cosme Velho</span>
             </a>
             {/* Dois telefones, dois papéis. Atendimento é o WhatsApp que responde a família
                 interessada (o mesmo dos botões e dos informativos); Secretaria é o administrativo.

@@ -25,8 +25,8 @@ const linkCls = 'text-montessori-green font-semibold underline hover:no-underlin
 
 export const EscolaCosmeVelho: React.FC = () => {
   usePageMeta(
-    'Escola infantil no Cosme Velho | Escola Montessoriana',
-    'Escola infantil Montessori no início do Cosme Velho, de 9 meses ao Ensino Fundamental. Rua das Laranjeiras, 540, trecho que já é Cosme Velho.'
+    'Escola no Cosme Velho: educação infantil Montessori',
+    'Escola Montessori no início do Cosme Velho: educação infantil (creche e pré-escola) e Ensino Fundamental. A 500 metros da estação do Trem do Corcovado.'
   );
 
   return (
@@ -79,10 +79,31 @@ export const EscolaCosmeVelho: React.FC = () => {
         />
       </LandingSection>
 
-      <LandingSection heading="Da educação infantil ao Fundamental, no mesmo lugar">
+      <LandingSection heading="Como chegar à escola">
         <P>
-          A criança pode entrar bebê e seguir na mesma escola até o Ensino Fundamental. As turmas são de idades
-          misturadas, como em toda escola Montessori:
+          A entrada fica na <strong>Rua das Laranjeiras, 540</strong> (fundos, segundo andar).
+        </P>
+        <P>
+          De ônibus, a linha <strong>422</strong> liga o Largo do Machado ao Cosme Velho e para no ponto{' '}
+          <strong>Pires de Almeida</strong>, a menos de um minuto a pé da escola. De metrô, desça na estação Largo do
+          Machado e pegue o 422 ali ao lado.
+        </P>
+        <P>
+          <a
+            href="https://www.google.com/maps/dir/?api=1&destination=Escola+Montessoriana+de+Laranjeiras%2C+Rio+de+Janeiro"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={linkCls}
+          >
+            Abrir o caminho no Google Maps
+          </a>
+        </P>
+      </LandingSection>
+
+      <LandingSection heading="Educação infantil e Ensino Fundamental no Cosme Velho">
+        <P>
+          A <strong>educação infantil</strong> reúne a creche e a pré-escola. Depois dela, a criança segue no Ensino
+          Fundamental sem mudar de escola. As turmas são de idades misturadas, como em toda escola Montessori:
         </P>
         <Bullets
           items={[

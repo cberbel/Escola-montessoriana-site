@@ -129,7 +129,7 @@ export const CrecheCosmeVelho: React.FC = () => {
         </P>
       </LandingSection>
 
-      <LandingSection heading="O que seu filho encontra aqui dentro">
+      <LandingSection heading="Berçário e creche: o que seu filho encontra aqui dentro">
         <P>
           A creche recebe bebês <strong>a partir de 9 meses</strong>. Até os 18 meses, há{' '}
           <strong>1 professora para cada 3 bebês</strong>.
