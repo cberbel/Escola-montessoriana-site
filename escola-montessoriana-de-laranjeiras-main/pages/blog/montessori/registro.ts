@@ -4,6 +4,17 @@ import type { BlogPostMeta } from '../posts';
 /** Textos de Maria Montessori com apresentação da escola: posts comuns do blog, publicados pela data. */
 export const montessoriPosts: BlogPostMeta[] = [
  {
+  "slug": "epigrafes-de-montessori",
+  "date": "2026-12-24",
+  "seoTitle": "Epígrafes de Maria Montessori em L'Idea Montessori",
+  "title": "Epígrafes de Montessori: sete frases curtas para quem educa uma criança",
+  "excerpt": "Entre 1927 e 1928, a revista L'Idea Montessori imprimiu sete frases assinadas por Maria Montessori. Cada uma cabe em poucas linhas e guarda uma ideia dela.",
+  "image": "/images/acolhimento/sorriso-professora.jpg",
+  "imageAlt": "Professora sorrindo acolhe criança pequena na sala durante a adaptação",
+  "dateDisplay": "24 de dezembro de 2026",
+  "readingTime": "5 min"
+ },
+ {
   "slug": "montessori-o-instinto-de-posse",
   "date": "2026-12-19",
   "seoTitle": "Montessori e o instinto de posse na criança",

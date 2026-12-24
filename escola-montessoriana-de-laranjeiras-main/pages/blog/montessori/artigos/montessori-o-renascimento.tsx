@@ -18,7 +18,13 @@ const artigo: ArtigoMontessori = {
   "A frase que mais incomoda à primeira leitura, a de que crescer é “um caminho de independência, e não um caminho de amor”, não tira o amor da história: muda o lugar dele. O amor fica do lado do adulto, e a prova dele é a independência que a criança vai ganhando. A outra palavra que pede atenção é “inútil”. Montessori não manda retirar toda ajuda, manda retirar a que já não serve, o que obriga o adulto a olhar a criança de novo a cada fase. O texto foi composto à máquina, ocupando a página inteira, com a assinatura dela reproduzida ao pé, e quase a mesma frase final aparece, com a letra dela, na capa do fascículo."
  ],
  "tituloSecao": "O texto de Maria Montessori, na íntegra",
- "relacionados": [],
+ "relacionados": [
+  {
+   "slug": "epigrafes-de-montessori",
+   "titulo": "Epígrafes em L'Idea Montessori (1927–1928)",
+   "ano": "1927–1928"
+  }
+ ],
  "ponte": [
   {
    "to": "/montessori-x-tradicional",
